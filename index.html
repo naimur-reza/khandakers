@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khandaker's — Under Maintenance</title>
+
+    <!-- SEO -->
+    <meta
+      name="description"
+      content="Khandaker's is currently under maintenance. We’ll be back soon with something awesome."
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Inter", sans-serif;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+        color: #ffffff;
+        padding: 20px;
+      }
+
+      .container {
+        max-width: 520px;
+        width: 100%;
+        text-align: center;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(14px);
+        border-radius: 20px;
+        padding: 48px 32px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+        animation: fadeIn 1s ease;
+      }
+
+      h1 {
+        font-size: 2.4rem;
+        font-weight: 700;
+        margin-bottom: 12px;
+        letter-spacing: 0.5px;
+      }
+
+      h1 span {
+        background: linear-gradient(90deg, #4facfe, #00f2fe);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      p {
+        font-size: 1rem;
+        line-height: 1.6;
+        opacity: 0.9;
+        margin-bottom: 32px;
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 10px 20px;
+        border-radius: 999px;
+        background: rgba(79, 172, 254, 0.15);
+        color: #4facfe;
+        font-weight: 600;
+        font-size: 0.9rem;
+        animation: pulse 2s infinite;
+      }
+
+      footer {
+        margin-top: 40px;
+        font-size: 0.85rem;
+        opacity: 0.6;
+      }
+
+      @keyframes pulse {
+        0% {
+          box-shadow: 0 0 0 0 rgba(79, 172, 254, 0.6);
+        }
+        70% {
+          box-shadow: 0 0 0 16px rgba(79, 172, 254, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(79, 172, 254, 0);
+        }
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (max-width: 480px) {
+        h1 {
+          font-size: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Khandaker's <span>Maintenance</span></h1>
+      <p>
+        We’re currently working behind the scenes to build something clean,
+        fast, and powerful. Thanks for your patience — we’ll be live very soon.
+      </p>
+
+      <div class="badge">🚧 Under Maintenance</div>
+
+      <footer>© 2026 Khandaker's. All rights reserved.</footer>
+    </div>
+  </body>
+</html>
